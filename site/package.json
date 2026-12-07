@@ -42,7 +42,7 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "typescript": "^5.9.3",
-    "wrangler": "4.156.0"
+    "wrangler": "4.171.1"
   },
   "engines": {
     "node": ">=20"
